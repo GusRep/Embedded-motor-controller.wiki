@@ -17,4 +17,5 @@ Position control scheme:
 Speed control scheme:
 ![](https://github.com/GusRep/Embedded-motor-controller/blob/master/vel.JPG)
 
-
+System Identification of the plant:
+![](https://github.com/GusRep/Embedded-motor-controller/blob/master/F0005TEK.JPG)
